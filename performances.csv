@@ -1,0 +1,16 @@
+id,nom,type,performance
+1,Amine,Coureur,12.5
+1,Amine,Coureur,12.1
+1,Amine,Coureur,11.8
+2,Sarah,Nageur,35.5
+2,Sarah,Nageur,34.9
+2,Sarah,Nageur,34.5
+3,Yanis,Cycliste,60.4
+3,Yanis,Cycliste,58.9
+3,Yanis,Cycliste,57.8
+4,Lina,Coureur,13.2
+4,Lina,Coureur,12.9
+5,Karim,Nageur,36.2
+5,Karim,Nageur,35.8
+6,Nora,Cycliste,61.5
+7,Erreur,Coureur,-5

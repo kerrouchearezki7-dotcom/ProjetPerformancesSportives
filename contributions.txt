@@ -1,0 +1,29 @@
+CONTRIBUTIONS DU GROUPE
+
+Arezki Kerrouche
+NAIT MOHAND YANIS
+
+- Création de Athlete
+- Création de Performance
+- Création de Coureur
+- Création de Nageur
+- Création de Cycliste
+- Création de GestionAthletes
+- Création de LecteurCSV
+- Création de GenerateurRapport
+- Création de Main
+- Création du fichier CSV
+- Tests et corrections
+
+Nom du partenaire
+
+- Vérification du projet
+- Participation au développement
+- Documentation
+- Tests
+
+Travail réalisé ensemble
+
+- Préparation de la présentation
+- Validation des résultats
+- Débogage
