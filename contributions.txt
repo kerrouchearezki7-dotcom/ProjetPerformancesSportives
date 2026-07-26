@@ -15,7 +15,7 @@ Arezki Kerrouche
 - Création du fichier CSV
 - Tests et corrections
 
-Nait Mohand Yanis
+Nait Mohand yanis
 
 - Vérification du projet
 - Participation au développement
