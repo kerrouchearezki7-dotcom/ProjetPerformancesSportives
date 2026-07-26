@@ -1,7 +1,7 @@
 CONTRIBUTIONS DU GROUPE
 
 Arezki Kerrouche
-NAIT MOHAND YANIS
+
 
 - Création de Athlete
 - Création de Performance
@@ -15,7 +15,7 @@ NAIT MOHAND YANIS
 - Création du fichier CSV
 - Tests et corrections
 
-Nom du partenaire
+Nait Mohand Yanis
 
 - Vérification du projet
 - Participation au développement
