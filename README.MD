@@ -3,7 +3,7 @@
 ## Membres
 
 - Arezki Kerrouche
-- Nom de ton partenaire
+- Nait Mohand Yanis
 
 ## Description
 
