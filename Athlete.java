@@ -1,6 +1,7 @@
 import java.util.ArrayList;
 
-public abstract class Athlete implements Analysable {
+public abstract class Athlete
+        implements Analysable, Comparable<Athlete> {
 
     private int id;
     private String nom;
@@ -59,7 +60,7 @@ public abstract class Athlete implements Analysable {
                         performances.size() - 1
                 ).getValeur();
 
-        return derniere - premiere;
+        return premiere - derniere;
     }
 
     @Override
@@ -68,6 +69,39 @@ public abstract class Athlete implements Analysable {
         return id + " - "
                 + nom
                 + " - Moyenne : "
-                + calculerMoyenne();
+                + calculerMoyenne()
+                + " - Meilleure performance : "
+                + meilleurePerformance();
+
+    }
+    public double meilleurePerformance() {
+
+        if (performances.isEmpty()) {
+            return 0;
+        }
+
+        double meilleure =
+                performances.get(0).getValeur();
+
+        for (Performance p : performances) {
+
+            if (p.getValeur() < meilleure) {
+                meilleure = p.getValeur();
+            }
+        }
+
+        return meilleure;
+    }
+
+
+
+    @Override
+    public int compareTo(Athlete autre) {
+
+        return Double.compare(
+                this.meilleurePerformance(),
+                autre.meilleurePerformance()
+        );
+
     }
 }
