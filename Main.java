@@ -4,9 +4,11 @@ public class Main {
 
         GestionAthletes gestion =
                 new GestionAthletes();
+        System.out.println(new java.io.File(".").getAbsolutePath());
+
 
         LecteurCSV.chargerFichier(
-                "performances.csv",
+                "src/performances.csv",
                 gestion
         );
 
