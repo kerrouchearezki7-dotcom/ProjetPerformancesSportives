@@ -3,7 +3,7 @@ CONTRIBUTIONS DU GROUPE
 Arezki Kerrouche
 
 
-- Création de Athlete
+- Création de Athlete 
 - Création de Performance
 - Création de Coureur
 - Création de Nageur
